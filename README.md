@@ -1,5 +1,4 @@
 
-@'
 # Sentiment Analysis App
 
 A Streamlit app that classifies text as positive or negative using a Hugging Face transformer model. It shows the label, a confidence score, and a history of your analyses.
@@ -39,4 +38,4 @@ python -m pytest tests/ -v
 ## License
 
 See [LICENSE](LICENSE).
-'@ |
+
