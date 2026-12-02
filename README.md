@@ -1,4 +1,4 @@
-cd D:\sentiment-analysis-app
+
 @'
 # Sentiment Analysis App
 
